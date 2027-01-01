@@ -11,7 +11,7 @@
 }
 .topbar-left{display:flex;align-items:center;gap:14px;}
 .nav-toggle{
-  display:grid;place-items:center;width:34px;height:34px;
+  display:grid;place-items:center;width:34px;height:34px;padding:0;
   border:1px solid var(--line-strong);background:var(--paper-raise);border-radius:5px;
   cursor:pointer;color:var(--ink);font-size:14px;line-height:1;
 }

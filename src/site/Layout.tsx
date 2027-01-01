@@ -115,7 +115,9 @@ function Shell() {
         <div className="topbar-left">
           <button className="nav-toggle" onClick={() => setOpen((o) => !o)}
             aria-label="切换全局导航" aria-expanded={open}>
-            <span className="nav-toggle-icon">{open ? '✕' : '☰'}</span>
+            <svg className="nav-toggle-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
+              <path d={open ? 'M4 4L14 14M14 4L4 14' : 'M2.5 4H15.5M2.5 9H15.5M2.5 14H15.5'}/>
+            </svg>
           </button>
           <Link to="/" onClick={closeIfNarrow} className="wordmark">
             观众 <span className="arrow">→</span> 导演

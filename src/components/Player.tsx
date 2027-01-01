@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect, type ReactNode } from 'react'
+import { useState, useRef, useEffect, type ReactNode, type CSSProperties } from 'react'
 import meta from '../clips.json'
 
 type Props = {
@@ -9,11 +9,12 @@ type Props = {
   overlay?: (n: number) => ReactNode
   subtitle?: (n: number) => string
   lead?: boolean
+  videoStyle?: (n:number) => CSSProperties
 }
 function clock(n:number) {
   return [Math.floor(n/24),n%24].map(x=>String(x).padStart(2,'0')).join(':')
 }
-export function Player({clip,title,marks=[],overlay,subtitle,children,lead}: Props) {
+export function Player({clip,title,marks=[],overlay,subtitle,children,lead,videoStyle}: Props) {
   const info=meta[clip as keyof typeof meta]
   const video=useRef<HTMLVideoElement>(null)
   const stage=useRef<HTMLDivElement>(null)
@@ -91,7 +92,7 @@ export function Player({clip,title,marks=[],overlay,subtitle,children,lead}: Pro
   const cap=opened&&cc&&subtitle?.(f)
   return <div className="player" ref={stage} aria-label={title} role="group">
     <div className="screen">
-      <video ref={video} src={__FILM_MEDIA__+'/clips/'+clip+'.mp4'} loop={loop} muted={mute} playsInline
+      <video ref={video} style={videoStyle?.(f)} src={__FILM_MEDIA__+'/clips/'+clip+'.mp4'} loop={loop} muted={mute} playsInline
         aria-label={title} preload={lead?'none':'auto'} poster={lead?__FILM_MEDIA__+'/stills/cover.jpg':undefined}
         controls={manual} onPlay={()=>{setOpened(true);setPlaying(true)}}
         onPause={()=>setPlaying(false)} onError={()=>setError(true)}
