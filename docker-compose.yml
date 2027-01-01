@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: film-whitepaper:latest
+    container_name: film-whitepaper
+    restart: always
+    ports:
+      - "127.0.0.1:5197:80"
