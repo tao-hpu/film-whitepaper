@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://film.fim.ai/sitemap.xml

@@ -1,0 +1,214 @@
+{
+  "look-0": {
+    "n": 84,
+    "a": true
+  },
+  "look-1": {
+    "n": 84,
+    "a": true
+  },
+  "look-1t": {
+    "n": 84,
+    "a": true
+  },
+  "look-2": {
+    "n": 84,
+    "a": true
+  },
+  "look-2t": {
+    "n": 84,
+    "a": true
+  },
+  "look-3": {
+    "n": 84,
+    "a": true
+  },
+  "look-3t": {
+    "n": 84,
+    "a": true
+  },
+  "look-4": {
+    "n": 84,
+    "a": true
+  },
+  "look-4t": {
+    "n": 84,
+    "a": true
+  },
+  "look-5": {
+    "n": 84,
+    "a": true
+  },
+  "look-5t": {
+    "n": 84,
+    "a": true
+  },
+  "look-6": {
+    "n": 84,
+    "a": true
+  },
+  "look-6t": {
+    "n": 84,
+    "a": true
+  },
+  "look-7": {
+    "n": 84,
+    "a": true
+  },
+  "look-7t": {
+    "n": 84,
+    "a": true
+  },
+  "look-8": {
+    "n": 84,
+    "a": true
+  },
+  "look-8t": {
+    "n": 84,
+    "a": true
+  },
+  "look-9": {
+    "n": 84,
+    "a": true
+  },
+  "look-9t": {
+    "n": 84,
+    "a": true
+  },
+  "look-10": {
+    "n": 84,
+    "a": true
+  },
+  "look-10t": {
+    "n": 84,
+    "a": true
+  },
+  "look-11": {
+    "n": 84,
+    "a": true
+  },
+  "look-11t": {
+    "n": 84,
+    "a": true
+  },
+  "look-12": {
+    "n": 84,
+    "a": true
+  },
+  "look-12t": {
+    "n": 84,
+    "a": true
+  },
+  "look-13": {
+    "n": 84,
+    "a": true
+  },
+  "look-13t": {
+    "n": 84,
+    "a": true
+  },
+  "look-14": {
+    "n": 84,
+    "a": true
+  },
+  "punch": {
+    "n": 84,
+    "a": true
+  },
+  "axis-0": {
+    "n": 89,
+    "a": true
+  },
+  "axis-1": {
+    "n": 89,
+    "a": true
+  },
+  "hat-0": {
+    "n": 53,
+    "a": false
+  },
+  "hat-6": {
+    "n": 47,
+    "a": false
+  },
+  "hat-12": {
+    "n": 41,
+    "a": false
+  },
+  "pov": {
+    "n": 184,
+    "a": true
+  },
+  "cup": {
+    "n": 148,
+    "a": false
+  },
+  "nocup": {
+    "n": 101,
+    "a": false
+  },
+  "j-0": {
+    "n": 84,
+    "a": true
+  },
+  "j-6": {
+    "n": 84,
+    "a": true
+  },
+  "j-12": {
+    "n": 84,
+    "a": true
+  },
+  "j-18": {
+    "n": 84,
+    "a": true
+  },
+  "l-24": {
+    "n": 86,
+    "a": true
+  },
+  "l-18": {
+    "n": 86,
+    "a": true
+  },
+  "l-12": {
+    "n": 86,
+    "a": true
+  },
+  "l-6": {
+    "n": 86,
+    "a": true
+  },
+  "order-abc": {
+    "n": 108,
+    "a": false
+  },
+  "order-acb": {
+    "n": 108,
+    "a": false
+  },
+  "order-bac": {
+    "n": 108,
+    "a": false
+  },
+  "order-bca": {
+    "n": 108,
+    "a": false
+  },
+  "order-cab": {
+    "n": 108,
+    "a": false
+  },
+  "order-cba": {
+    "n": 108,
+    "a": false
+  },
+  "horizon": {
+    "n": 184,
+    "a": false
+  },
+  "glance": {
+    "n": 140,
+    "a": false
+  }
+}
