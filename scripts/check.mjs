@@ -3,7 +3,7 @@ import { strict as assert } from 'node:assert'
 const meta=JSON.parse(readFileSync('src/clips.json','utf8'))
 const plan=readFileSync('src/chapters.ts','utf8').split('\n').filter(s=>s.includes("status: 'live',"))
 const lessons=plan.map(line=>line.match(/slug: '([^']+)'/)[1])
-assert.ok(lessons.length>=8)
+assert.ok(lessons.length>=10)
 assert.equal(new Set(lessons).size,lessons.length)
 const widgets=readFileSync('src/widgets/index.tsx','utf8').split('export const widgets:').pop()
 for(const line of plan){

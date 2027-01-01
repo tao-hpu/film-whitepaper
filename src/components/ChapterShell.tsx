@@ -1,7 +1,26 @@
-import { Note } from "./Note"
+import { useState } from "react"
 import { type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { findChapter, neighbors, live } from '../chapters'
+
+function ShareLesson() {
+  const [label, change] = useState('分享本课实验')
+  const [link, fallback] = useState('')
+  async function copy() {
+    const url = location.origin + location.pathname + '#tool'
+    try {
+      await navigator.clipboard.writeText(url)
+      change('链接已复制')
+      setTimeout(() => change('分享本课实验'), 2200)
+    } catch {
+      fallback(url)
+    }
+  }
+  return <div className="lesson-share">
+    <button type="button" onClick={copy} aria-live="polite">{label} ↗</button>
+    {link && <input type="text" readOnly aria-label="本课实验链接" value={link} onFocus={e=>e.target.select()}/>}
+  </div>
+}
 
 export function ChapterShell({ slug, part, lede, children }: {
   slug: string
@@ -25,7 +44,7 @@ export function ChapterShell({ slug, part, lede, children }: {
       </header>
 
       {children}
-      <Note slug={slug}/>
+      <ShareLesson/>
 
       <nav className="pager">
         {prev

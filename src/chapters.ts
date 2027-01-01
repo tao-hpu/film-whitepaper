@@ -22,9 +22,9 @@ export const parts: {name: string, chapters: Chapter[]}[] = [
     { slug: 'montage', num: '07', title: '蒙太奇与时间', hook: '三个人都没说话，谁先发现了谁？', bridge: '用顺序改变意义', status: 'live', tool: '重排三个镜头', file: '07.md', keywords: '库里肖夫 平行 交叉 蒙太奇 省略 形状匹配 转场 graphic match cut montage' },
     { slug: 'rule-of-six', num: '08', title: '默奇的剪辑六法则', hook: '情绪对了，杯子却移位了。该留哪一条？', bridge: '做一次剪辑取舍', status: 'live', tool: '跟踪视线，做出取舍', file: '08.md', keywords: '沃尔特 Walter Murch 眨眼之间 视觉焦点 视线 视觉重心 情绪 六法则 审片 51% eye trace' },
   ] },
-  { name: '摄影与导演 · 预告', chapters: [
-    { slug: 'lens', num: '09', title: '焦距与透视', hook: '同一张脸，为什么换个距离就变了？', bridge: '', status: 'planned', tool: '', file: '', keywords: '' },
-    { slug: 'movement', num: '10', title: '摄影机运动', hook: '人物没动，世界为什么转了起来？', bridge: '', status: 'planned', tool: '', file: '', keywords: '' },
+  { name: '摄影与导演', chapters: [
+    { slug: 'lens', num: '09', title: '焦距与透视', hook: '人一样大，身后的街道为什么忽然近了？', bridge: '分清视角与透视', status: 'live', tool: '换焦距，挪机位', file: '09.md', keywords: '焦段 长焦 广角 视场角 压缩感 畸变 变焦 裁切 机位 距离 透视 dolly zoom' },
+    { slug: 'movement', num: '10', title: '摄影机运动', hook: '人向后倒，能让整条街替他转过去吗？', bridge: '选择运动的参照物', status: 'live', tool: '把画面锁在人物身上', file: '10.md', keywords: '运动镜头 推 拉 摇 移 跟 升降 翻滚 滚转 运镜 第一视角 主观 POV 升级 身体锁定 参照物 tracking roll' },
   ] },
 ]
 export const allChapters=parts.flatMap(p=>p.chapters)

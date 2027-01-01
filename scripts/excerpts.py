@@ -60,6 +60,10 @@ for order in itertools.permutations(shots):
     add('order-'+''.join(order),[('final',*shots[k]) for k in order])
 add('horizon',[('final',2126,2310)])
 add('glance',[('final',1965,2105)])
+add('street',[('final',2310,2376)])
+add('sunset',[('final',2376,2487)])
+add('dodge',[('final',2680,2776)])
+add('reveal',[('final',4327,4424)])
 if __name__=='__main__':
     with ThreadPoolExecutor(max_workers=3) as pool:
         meta=dict(pool.map(render,tasks))

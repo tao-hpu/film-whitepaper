@@ -13,4 +13,6 @@ still j-12 1.6 05
 still look-14 2.21 06
 still order-abc 0.48 07
 still cup 3.1 08
+still street 0.94 09
+still dodge 2.5 10
 ffmpeg -nostdin -v error -y -i public/clips/horizon.mp4 -vf 'fps=1.3,scale=160:90,tile=10x1' -frames:v 1 -q:v 3 public/stills/strip.jpg

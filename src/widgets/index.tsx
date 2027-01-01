@@ -1,4 +1,5 @@
 import {useState, type ReactNode, type ComponentType} from 'react'
+import {Lens,Motion,Reveal} from './Camera'
 import {Player} from '../components/Player'
 
 function Lab({title,children}:{title:string;children:ReactNode}){
@@ -144,4 +145,4 @@ function Eye(){
     <Hint>在切点前停住，用手指预判下一张脸的位置，再前进一帧。圈出的是人物眼睛的大致区域，观众可能先看杯子。这里没有采集眼动数据。</Hint>
   </Lab>
 }
-export const widgets:Record<string,ComponentType>={jump:Jump,axis:Axis,action:Action,detail:Detail,pov:Pov,sound:Sound,timing:Timing,montage:Montage,eye:Eye}
+export const widgets:Record<string,ComponentType>={jump:Jump,axis:Axis,action:Action,detail:Detail,pov:Pov,sound:Sound,timing:Timing,montage:Montage,eye:Eye,lens:Lens,motion:Motion,reveal:Reveal}

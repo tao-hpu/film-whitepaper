@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { findChapter } from '../chapters'
 
 const SITE = '电影白皮书'
-const DEFAULT_DESC = '用《第三眼》的真实剪辑片段做八次实验。从一次跳切开始，学会看片、选镜头和下刀。'
+const DEFAULT_DESC = '用《第三眼》的真实剪辑片段做十次实验。从一次跳切开始，学会看片、选镜头和下刀。'
 
 function setMeta(name: string, content: string) {
   let el = document.querySelector<HTMLMetaElement>(`meta[name="${name}"]`)
